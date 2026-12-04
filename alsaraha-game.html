@@ -505,7 +505,7 @@ let isOwner=false;/* true = هالجهاز فاتح الغرفة */
 const UID=(()=>{let u=ls.get('srUid','');if(!u){u=Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);ls.set('srUid',u)}return u})();
 let SESS=ls.get('srSess',null);
 const ROLE_N={owner:'المالك',deputy:'نائب المالك',mod:'المشرف'},ROLE_I={owner:'👑',deputy:'⭐',mod:'🛡️'},RANK={owner:3,deputy:2,mod:1};
-const STAFF=/*STAFF*/[]/*ENDSTAFF*/;
+const STAFF=/*STAFF*/[{"k":["43aee29b435ca7717f05b82fa45aa678d142f7bca740bbe36c4f74852a5b63a8","3c4a50007e9669e26215fd9f62dc42e5c21c115e31c6cdb58f8ccd904ae9fcde"],"s":"Xoav8kf3FafapLSmpj1ZIw==","iv":"nbCbyuUpTNBG4WdK","c":"VRUWt87i9hXsYvWKlM1MfanIaf0UQad1n8O0e+6SR5FdgC4/0ITIRGwk+DdsUWFPMQAuAhaqXV2wa0Xl1uNe/M8PDFIroM6fUEQUiQehaAuihuFiSdrSe2mr/N7/VRLNCidP+B5IgLMr9yPvSC2sbRvLsRVpq976ActGLqCiTaE=","i":310000},{"k":["f22759e7da2f593029383a400c5fdb92c4aff57cbd627bd62827f8e961ec7077","166d6723b53c05cbe8641d463d0f79b5d39d67797e5be59f9a9fb8f3e97bcebc"],"s":"poW2YAWSQsA/8IDOT+BETQ==","iv":"7xV47vocmL8g64ct","c":"TiO4OgDUH/6BJKUyzSDfAhvdOiK5h3KzHkYc04fcJmOWAl4QfmyQ9VyEaM5aYtotUBpcEA9QILjj0gLlS+657iJ76S9iBLcOyEVxGV63aEhkSL6mk+gJzJitbXIRbxqMmN6GGxlypBnYSBYyXYZyHY4YZac=","i":310000}]/*ENDSTAFF*/;
 let myCode='',hostId='',myProof='',lastV=null;
 const lastKey='srLast_'+roomCode;
 const shareUrl=()=>location.origin+location.pathname+'?room='+((V&&V.code)||myCode||roomCode);
